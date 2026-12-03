@@ -10,3 +10,6 @@ Resultados del ejercicio de mensaje UDP:
 
 El resultado de este ejercicio no fue el esperado
 <img width="1008" height="797" alt="Captura de pantalla 2026-12-03 093657" src="https://github.com/user-attachments/assets/3ef3fd24-fe0e-41a7-95f3-e6f2e50a0b36" />
+
+Actualización: al final se logró ejecutar:
+<img width="1017" height="846" alt="Captura de pantalla 2026-12-03 095230" src="https://github.com/user-attachments/assets/4329a88d-ddc9-490c-ab51-3eef82c951f5" />
